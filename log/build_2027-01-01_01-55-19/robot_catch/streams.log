@@ -1,0 +1,19 @@
+[0.978s] Invoking command in '/home/malikdon/Music/robot_catch/build/robot_catch': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/malikdon/Music/robot_catch/build/robot_catch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/malikdon/Music/robot_catch/install/robot_catch/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/malikdon/Music/robot_catch/build/robot_catch/build --no-deps symlink_data
+[1.259s] running develop
+[1.441s] running egg_info
+[1.458s] writing robot_catch.egg-info/PKG-INFO
+[1.458s] writing dependency_links to robot_catch.egg-info/dependency_links.txt
+[1.459s] writing entry points to robot_catch.egg-info/entry_points.txt
+[1.459s] writing requirements to robot_catch.egg-info/requires.txt
+[1.459s] writing top-level names to robot_catch.egg-info/top_level.txt
+[1.494s] reading manifest file 'robot_catch.egg-info/SOURCES.txt'
+[1.494s] writing manifest file 'robot_catch.egg-info/SOURCES.txt'
+[1.513s] running build_ext
+[1.513s] Creating /home/malikdon/Music/robot_catch/install/robot_catch/lib/python3.12/site-packages/robot-catch.egg-link (link to .)
+[1.514s] Installing turtle_chase script to /home/malikdon/Music/robot_catch/install/robot_catch/lib/robot_catch
+[1.514s] Installing turtle_move script to /home/malikdon/Music/robot_catch/install/robot_catch/lib/robot_catch
+[1.514s] Installing turtle_spawn script to /home/malikdon/Music/robot_catch/install/robot_catch/lib/robot_catch
+[1.515s] 
+[1.515s] Installed /home/malikdon/Music/robot_catch/build/robot_catch
+[1.515s] running symlink_data
+[1.545s] Invoked command in '/home/malikdon/Music/robot_catch/build/robot_catch' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/malikdon/Music/robot_catch/build/robot_catch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/malikdon/Music/robot_catch/install/robot_catch/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/malikdon/Music/robot_catch/build/robot_catch/build --no-deps symlink_data

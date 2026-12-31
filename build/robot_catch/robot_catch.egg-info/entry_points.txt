@@ -1,0 +1,4 @@
+[console_scripts]
+main = robot_catch.main:main
+turtle_chase = robot_catch.turtle_chase:main
+turtle_move = robot_catch.turtle_random_movement:main

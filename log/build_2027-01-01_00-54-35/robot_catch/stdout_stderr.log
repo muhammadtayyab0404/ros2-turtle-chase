@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing robot_catch.egg-info/PKG-INFO
+writing dependency_links to robot_catch.egg-info/dependency_links.txt
+writing entry points to robot_catch.egg-info/entry_points.txt
+writing requirements to robot_catch.egg-info/requires.txt
+writing top-level names to robot_catch.egg-info/top_level.txt
+reading manifest file 'robot_catch.egg-info/SOURCES.txt'
+writing manifest file 'robot_catch.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/malikdon/Music/robot_catch/install/robot_catch/lib/python3.12/site-packages/robot-catch.egg-link (link to .)
+Installing turtle_chase script to /home/malikdon/Music/robot_catch/install/robot_catch/lib/robot_catch
+Installing turtle_move script to /home/malikdon/Music/robot_catch/install/robot_catch/lib/robot_catch
+Installing turtle_spawn script to /home/malikdon/Music/robot_catch/install/robot_catch/lib/robot_catch
+
+Installed /home/malikdon/Music/robot_catch/build/robot_catch
+running symlink_data
